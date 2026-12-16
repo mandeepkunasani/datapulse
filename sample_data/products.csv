@@ -1,0 +1,13 @@
+product_id,product_name,category,list_price
+P-100,Wireless Earbuds,electronics,59.0
+P-101,Smartwatch,electronics,199.0
+P-102,USB-C Charger,electronics,19.0
+P-200,Running Shoes,apparel,89.0
+P-201,Rain Jacket,apparel,120.0
+P-202,Cotton T-Shirt,apparel,15.0
+P-300,Coffee Beans 1kg,grocery,22.0
+P-301,Green Tea,grocery,9.5
+P-302,Olive Oil,grocery,14.0
+P-400,Desk Lamp,home,35.0
+P-401,Throw Pillow,home,18.0
+P-402,Cookware Set,home,149.0

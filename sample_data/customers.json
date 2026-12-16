@@ -1,0 +1,1404 @@
+{
+ "data": [
+  {
+   "customer_id": "C-0001",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2023-05-14",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0002",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-08-17",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0003",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2025-05-07",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0004",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2023-07-16",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0005",
+   "segment": "enterprise",
+   "tier": "gold",
+   "signup_date": "2024-05-02",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0006",
+   "segment": "enterprise",
+   "tier": "gold",
+   "signup_date": "2023-08-26",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0007",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-01-16",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0008",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2024-08-28",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0009",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2025-04-23",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0010",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2025-06-18",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0011",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2024-03-13",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0012",
+   "segment": "enterprise",
+   "tier": "gold",
+   "signup_date": "2024-03-31",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0013",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-05-20",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0014",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-11-19",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0015",
+   "segment": "enterprise",
+   "tier": "gold",
+   "signup_date": "2024-03-07",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0016",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-08-22",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0017",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-12-11",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0018",
+   "segment": "small_business",
+   "tier": "platinum",
+   "signup_date": "2024-11-18",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0019",
+   "segment": "enterprise",
+   "tier": "gold",
+   "signup_date": "2024-07-08",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0020",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2024-10-10",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0021",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-05-08",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0022",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-03-10",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0023",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-03-13",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0024",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-09-21",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0025",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2023-12-05",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0026",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-02-06",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0027",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-09-06",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0028",
+   "segment": "consumer",
+   "tier": "platinum",
+   "signup_date": "2023-10-26",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0029",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2025-06-07",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0030",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-05-22",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0031",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-06-16",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0032",
+   "segment": "enterprise",
+   "tier": "gold",
+   "signup_date": "2024-11-28",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0033",
+   "segment": "enterprise",
+   "tier": "platinum",
+   "signup_date": "2025-04-10",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0034",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2025-01-02",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0035",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-09-22",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0036",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2025-03-18",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0037",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-01-21",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0038",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2023-12-07",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0039",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2023-12-28",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0040",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-08-26",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0041",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-01-14",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0042",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-08-29",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0043",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-11-17",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0044",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2025-03-17",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0045",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2023-01-28",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0046",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2024-10-31",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0047",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-11-25",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0048",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2023-04-15",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0049",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2023-08-18",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0050",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2025-01-29",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0051",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-08-19",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0052",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2023-07-15",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0053",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-10-13",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0054",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-09-26",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0055",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-10-26",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0056",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-03-02",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0057",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2023-02-06",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0058",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-05-03",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0059",
+   "segment": "enterprise",
+   "tier": "platinum",
+   "signup_date": "2025-01-04",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0060",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2025-05-06",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0061",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-08-21",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0062",
+   "segment": "enterprise",
+   "tier": "platinum",
+   "signup_date": "2023-05-03",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0063",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2025-04-02",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0064",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2023-01-14",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0065",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-05-30",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0066",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2024-06-21",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0067",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2024-09-18",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0068",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2025-06-01",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0069",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-07-22",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0070",
+   "segment": "enterprise",
+   "tier": "gold",
+   "signup_date": "2023-05-03",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0071",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2025-04-05",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0072",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-08-07",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0073",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2023-09-12",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0074",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2024-03-09",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0075",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2025-04-19",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0076",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2023-02-17",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0077",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-02-03",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0078",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2023-11-20",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0079",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-01-31",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0080",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-09-29",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0081",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-05-11",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0082",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2025-03-25",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0083",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-01-18",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0084",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2024-07-08",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0085",
+   "segment": "enterprise",
+   "tier": "gold",
+   "signup_date": "2024-09-29",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0086",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-05-23",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0087",
+   "segment": "small_business",
+   "tier": "platinum",
+   "signup_date": "2024-03-04",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0088",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-07-02",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0089",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2025-04-02",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0090",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2025-06-19",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0091",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-07-26",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0092",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-05-07",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0093",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-11-23",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0094",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2024-04-29",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0095",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2023-02-15",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0096",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-01-20",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0097",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2025-05-22",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0098",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2024-11-20",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0099",
+   "segment": "enterprise",
+   "tier": "platinum",
+   "signup_date": "2024-08-15",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0100",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2025-02-24",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0101",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2023-04-13",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0102",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-07-31",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0103",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-07-04",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0104",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2025-02-10",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0105",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-02-11",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0106",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-03-27",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0107",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-02-27",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0108",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2025-02-13",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0109",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2023-06-02",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0110",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-05-10",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0111",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2023-07-10",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0112",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2023-05-31",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0113",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2024-07-04",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0114",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2024-02-28",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0115",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-10-02",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0116",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-08-06",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0117",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2025-03-03",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0118",
+   "segment": "small_business",
+   "tier": "platinum",
+   "signup_date": "2024-05-06",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0119",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2025-04-21",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0120",
+   "segment": "small_business",
+   "tier": "platinum",
+   "signup_date": "2023-03-16",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0121",
+   "segment": "enterprise",
+   "tier": "gold",
+   "signup_date": "2023-02-16",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0122",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2024-10-25",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0123",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2023-09-05",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0124",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-09-28",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0125",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-02-16",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0126",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2025-01-16",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0127",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2025-05-03",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0128",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-08-17",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0129",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-12-06",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0130",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-08-04",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0131",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-11-23",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0132",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-03-18",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0133",
+   "segment": "small_business",
+   "tier": "gold",
+   "signup_date": "2023-09-14",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0134",
+   "segment": "enterprise",
+   "tier": "gold",
+   "signup_date": "2024-01-19",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0135",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-11-23",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0136",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2023-12-13",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0137",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-12-27",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0138",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2025-01-15",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0139",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2024-10-08",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0140",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-11-02",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0141",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-07-27",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0142",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2024-10-27",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0143",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-07-11",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0144",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-06-30",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0145",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2025-02-11",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0146",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-10-05",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0147",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2023-02-13",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0148",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-12-13",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0149",
+   "segment": "small_business",
+   "tier": "gold",
+   "signup_date": "2024-04-03",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0150",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-04-25",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0151",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2024-11-28",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0152",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2025-01-14",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0153",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2024-08-03",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0154",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2025-04-15",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0155",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2025-05-30",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0156",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2023-06-24",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0157",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2024-01-14",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0158",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2024-03-31",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0159",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-08-20",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0160",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-06-25",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0161",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2024-09-07",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0162",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2023-04-21",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0163",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-10-02",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0164",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-06-26",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0165",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2024-10-23",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0166",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2024-11-04",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0167",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-04-01",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0168",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-08-28",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0169",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2023-12-14",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0170",
+   "segment": "small_business",
+   "tier": "gold",
+   "signup_date": "2024-12-12",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0171",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2024-09-07",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0172",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-12-18",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0173",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2024-03-23",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0174",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2025-03-16",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0175",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-07-25",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0176",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-12-17",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0177",
+   "segment": "enterprise",
+   "tier": "gold",
+   "signup_date": "2023-08-02",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0178",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-04-13",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0179",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-02-08",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0180",
+   "segment": "small_business",
+   "tier": "gold",
+   "signup_date": "2024-04-03",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0181",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-01-03",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0182",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2023-05-27",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0183",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-08-03",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0184",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2024-05-30",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0185",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-04-23",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0186",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-03-03",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0187",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-02-22",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0188",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2023-09-02",
+   "region": "west"
+  },
+  {
+   "customer_id": "C-0189",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-01-28",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0190",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-04-30",
+   "region": "south"
+  },
+  {
+   "customer_id": "C-0191",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2023-04-29",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0192",
+   "segment": "consumer",
+   "tier": "silver",
+   "signup_date": "2025-04-06",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0193",
+   "segment": "small_business",
+   "tier": "platinum",
+   "signup_date": "2024-04-21",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0194",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2023-09-30",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0195",
+   "segment": "small_business",
+   "tier": "silver",
+   "signup_date": "2023-12-20",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0196",
+   "segment": "consumer",
+   "tier": "bronze",
+   "signup_date": "2024-03-21",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0197",
+   "segment": "enterprise",
+   "tier": "silver",
+   "signup_date": "2023-04-18",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0198",
+   "segment": "enterprise",
+   "tier": "bronze",
+   "signup_date": "2023-06-24",
+   "region": "north"
+  },
+  {
+   "customer_id": "C-0199",
+   "segment": "small_business",
+   "tier": "bronze",
+   "signup_date": "2024-11-01",
+   "region": "east"
+  },
+  {
+   "customer_id": "C-0200",
+   "segment": "consumer",
+   "tier": "gold",
+   "signup_date": "2025-02-14",
+   "region": "west"
+  }
+ ]
+}

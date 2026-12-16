@@ -1,0 +1,208 @@
+name: datapulse
+
+x-api-env: &api-env
+  DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-datapulse}:${POSTGRES_PASSWORD:-datapulse}@postgres:5432/datapulse
+  REDIS_URL: redis://redis:6379/0
+  KAFKA_ENABLED: "true"
+  KAFKA_BOOTSTRAP: kafka:9092
+  STREAM_ENGINE: ${STREAM_ENGINE:-spark}
+  MINIO_ENDPOINT: minio:9000
+  MINIO_ACCESS_KEY: ${MINIO_ROOT_USER:-datapulse}
+  MINIO_SECRET_KEY: ${MINIO_ROOT_PASSWORD:-datapulse-secret}
+  MINIO_BUCKET: datapulse
+  AIRFLOW_URL: http://airflow-webserver:8080
+  AIRFLOW_USER: ${AIRFLOW_USER:-admin}
+  AIRFLOW_PASSWORD: ${AIRFLOW_PASSWORD:-admin}
+  JWT_SECRET: ${JWT_SECRET:?set JWT_SECRET in .env}
+  FERNET_KEY: ${FERNET_KEY:-}
+  SERVICE_TOKEN: ${SERVICE_TOKEN:?set SERVICE_TOKEN in .env}
+  CORS_ORIGINS: http://localhost:5173
+  DEMO_FEED_URL: http://127.0.0.1:8000/api/demo/feeds/orders
+  DEMO_PG_HOST: postgres
+  DEMO_PG_DB: crm
+  DEMO_PG_USER: crm_reader
+  DEMO_PG_PASSWORD: ${CRM_READER_PASSWORD:-crm_reader_pw}
+  ALERT_WEBHOOK_URL: ${ALERT_WEBHOOK_URL:-}
+
+x-airflow: &airflow
+  image: apache/airflow:2.10.3-python3.12
+  environment:
+    AIRFLOW__CORE__EXECUTOR: LocalExecutor
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER:-datapulse}:${POSTGRES_PASSWORD:-datapulse}@postgres:5432/airflow
+    AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    AIRFLOW__API__AUTH_BACKENDS: airflow.api.auth.backend.basic_auth
+    AIRFLOW__SCHEDULER__DAG_DIR_LIST_INTERVAL: "30"
+    AIRFLOW__SCHEDULER__MIN_FILE_PROCESS_INTERVAL: "30"
+    AIRFLOW__WEBSERVER__SECRET_KEY: ${JWT_SECRET}
+    DATAPULSE_API: http://api:8000/api
+    DATAPULSE_SERVICE_TOKEN: ${SERVICE_TOKEN}
+  volumes:
+    - ./airflow/dags:/opt/airflow/dags:ro
+  depends_on:
+    postgres: { condition: service_healthy }
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-datapulse}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-datapulse}
+      POSTGRES_DB: datapulse
+      CRM_READER_PASSWORD: ${CRM_READER_PASSWORD:-crm_reader_pw}
+    ports: ["5433:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./infra/postgres/init.sh:/docker-entrypoint-initdb.d/init.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER}"]
+      interval: 5s
+      retries: 20
+
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 20
+
+  kafka:
+    image: apache/kafka:3.8.1
+    ports: ["29092:29092"]
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,EXTERNAL://:29092
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,EXTERNAL://localhost:29092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_NUM_PARTITIONS: 3
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list >/dev/null 2>&1"]
+      interval: 10s
+      retries: 20
+
+  kafka-ui:
+    image: provectuslabs/kafka-ui:v0.7.2
+    ports: ["8082:8080"]
+    environment:
+      KAFKA_CLUSTERS_0_NAME: datapulse
+      KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:9092
+    depends_on: [kafka]
+
+  minio:
+    image: minio/minio:RELEASE.2024-11-07T00-52-20Z
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-datapulse}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-datapulse-secret}
+    ports: ["9000:9000", "9001:9001"]
+    volumes: [miniodata:/data]
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 5s
+      retries: 20
+
+  minio-init:
+    image: minio/mc:RELEASE.2024-11-17T19-35-25Z
+    depends_on:
+      minio: { condition: service_healthy }
+    entrypoint: >
+      /bin/sh -c "mc alias set lake http://minio:9000 $${MINIO_ROOT_USER:-datapulse} $${MINIO_ROOT_PASSWORD:-datapulse-secret} &&
+                  mc mb --ignore-existing lake/datapulse && echo bucket ready"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-datapulse}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-datapulse-secret}
+
+  api:
+    build: ./backend
+    environment: *api-env
+    ports: ["8000:8000"]
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+      kafka: { condition: service_healthy }
+      minio-init: { condition: service_completed_successfully }
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8000/api/health >/dev/null"]
+      interval: 10s
+      retries: 30
+      start_period: 60s
+
+  spark-streaming:
+    build: ./spark
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      MINIO_ENDPOINT: minio:9000
+      MINIO_ACCESS_KEY: ${MINIO_ROOT_USER:-datapulse}
+      MINIO_SECRET_KEY: ${MINIO_ROOT_PASSWORD:-datapulse-secret}
+      MINIO_BUCKET: datapulse
+      PGHOST: postgres
+      PGDATABASE: datapulse
+      PGUSER: ${POSTGRES_USER:-datapulse}
+      PGPASSWORD: ${POSTGRES_PASSWORD:-datapulse}
+    ports: ["4040:4040"]
+    depends_on:
+      api: { condition: service_healthy }
+    restart: unless-stopped
+
+  airflow-init:
+    <<: *airflow
+    entrypoint: /bin/bash
+    command: -c "airflow db migrate && airflow users create --username $${AIRFLOW_USER:-admin} --password $${AIRFLOW_PASSWORD:-admin} --firstname Data --lastname Pulse --role Admin --email admin@datapulse.local || true"
+    environment:
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER:-datapulse}:${POSTGRES_PASSWORD:-datapulse}@postgres:5432/airflow
+      AIRFLOW_USER: ${AIRFLOW_USER:-admin}
+      AIRFLOW_PASSWORD: ${AIRFLOW_PASSWORD:-admin}
+
+  airflow-webserver:
+    <<: *airflow
+    command: webserver
+    ports: ["8080:8080"]
+    depends_on:
+      airflow-init: { condition: service_completed_successfully }
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8080/health >/dev/null"]
+      interval: 15s
+      retries: 20
+    restart: unless-stopped
+
+  airflow-scheduler:
+    <<: *airflow
+    command: scheduler
+    depends_on:
+      airflow-init: { condition: service_completed_successfully }
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    environment:
+      VITE_PROXY_TARGET: http://api:8000
+    ports: ["5173:5173"]
+    depends_on: [api]
+
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    volumes: [./infra/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro]
+    ports: ["9090:9090"]
+
+  grafana:
+    image: grafana/grafana:11.3.1
+    environment:
+      GF_SECURITY_ADMIN_USER: ${GRAFANA_USER:-admin}
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:-admin}
+    volumes:
+      - ./infra/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./infra/grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports: ["3001:3000"]
+    depends_on: [prometheus]
+
+volumes:
+  pgdata:
+  miniodata:
