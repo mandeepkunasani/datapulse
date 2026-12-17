@@ -4,6 +4,16 @@ DataPulse connects data sources, ingests and validates data, runs batch pipeline
 
 > **Demo data is synthetic.** The seeded sources (product catalogue, customers, an orders REST feed, clickstream, IoT sensors and a small CRM database) are generated. They are labelled `demo`/`synthetic` in the UI. Every dashboard number comes from data that the local pipelines actually processed; none is hard-coded. **No external service needs credentials.**
 
+## Live demo
+
+| | |
+|---|---|
+| App | https://datapulse-mandeep.netlify.app |
+| API | https://datapulse-api-lbvb.onrender.com (docs at `/docs`) |
+| Demo login | admin@datapulse.local / Admin@12345 |
+
+Hosted on free tiers (Netlify + Render + Neon). The API sleeps when idle, so the first request after a break can take about a minute.
+
 ## Features
 
 | Area | Included |
